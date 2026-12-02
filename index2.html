@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OBMC Enroll Now</title>
+
+    <!-- Bootstrap CDN -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+
+  
+    <style>
+        body {
+            background-color: #eef4ff;
+            font-family: Arial, sans-serif;
+        }
+        .header-box {
+            background-color: #2b547e;
+            color: white;
+            padding: 30px 15px;
+            border-bottom: 3px solid gold;
+        }
+        .card-box {
+            border-radius: 10px;
+        }
+    </style>
+</head>
+<body>
+
+
+    <nav class="navbar navbar-expand-lg navbar-dark bg-dark">
+        <div class="container">
+            <a class="navbar-brand" href="#">OBMC</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="menu">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#info">Info</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#form">Enroll Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <div class="header-box text-center">
+        <h1>OBMC Enroll Now</h1>
+        <p>ICT 9 Second Quarter Skills Test | SY 2026–2027</p>
+    </div>
+
+ 
+    <div class="container mt-4">
+        <div class="row">
+
+            <!-- Left Side -->
+            <div class="col-md-5 mb-4" id="info">
+                <div class="bg-light p-4 shadow card-box">
+                    <h2>About Enrollment</h2>
+                    <p>Welcome to OB Montessori Center! Fill out the form to apply for next school year.</p>
+                    <p><b>Levels:</b> Casa, Grade 1–6, Grade 7–10, Grade 11–12</p>
+                    <p><b>Reminder:</b> Have your birth certificate and report card ready.</p>
+                </div>
+            </div>
+
+           
+            <div class="col-md-7 mb-4" id="form">
+                <div class="bg-light p-4 shadow card-box">
+                    <h2>Enrollment Form</h2>
+                    <form>
+                        <div class="mb-3">
+                            <label class="form-label">Student Name</label>
+                            <input type="text" class="form-control" placeholder="Enter full name">
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Email Address</label>
+                            <input type="email" class="form-control" placeholder="Enter email">
+                        </div>
+
+                        <div class="row">
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Campus</label>
+                                <select class="form-control">
+                                    <option>Choose campus</option>
+                                    <option>Angeles</option>
+                                    <option>Fairview</option>
+                                    <option>Greenhills</option>
+                                    <option>Las Piñas</option>
+                                    <option>Sta. Ana</option>
+                                </select>
+                            </div>
+                            <div class="col-md-6 mb-3">
+                                <label class="form-label">Grade Level</label>
+                                <select class="form-control">
+                                    <option>Choose grade</option>
+                                    <option>Casa</option>
+                                    <option>Grade 1 - 6</option>
+                                    <option>Grade 7 - 10</option>
+                                    <option>Grade 11 - 12</option>
+                                </select>
+                            </div>
+                        </div>
+
+                        <div class="mb-3">
+                            <label class="form-label">Notes / Questions</label>
+                            <textarea class="form-control" rows="2" placeholder="Optional"></textarea>
+                        </div>
+
+                        <button type="submit" class="btn btn-primary">Enroll Now</button>
+                    </form>
+                </div>
+            </div>
+
+        </div>
+    </div>
+
+</body>
+</html>
